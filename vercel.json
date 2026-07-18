@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://t.me/Tasfia0rthi",
+      "permanent": true
+    }
+  ]
+}
